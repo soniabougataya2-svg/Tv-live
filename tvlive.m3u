@@ -1,0 +1,71 @@
+#EXTM3U
+
+############### Tv live – News ###############
+
+#EXTINF:-1 group-title="News" tvg-logo="" ,DW News
+https://dwstream3-lh.akamaihd.net/i/dwstream3_live@124409/master.m3u8
+
+#EXTINF:-1 group-title="News" tvg-logo="" ,Al Jazeera Mubasher
+https://live-hls-web-ajm.getaj.net/AJM/index.m3u8
+
+#EXTINF:-1 group-title="News" tvg-logo="" ,France 24 Arabic
+https://static.france24.com/live/F24_AR_HI_HLS/live_web.m3u8
+
+#EXTINF:-1 group-title="News" tvg-logo="" ,Euronews English
+https://rakuten-euronews-1-gb.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="News" tvg-logo="" ,TRT World
+https://tv-trtworld.live.trt.com.tr/master_720.m3u8
+
+#EXTINF:-1 group-title="News" tvg-logo="" ,CGTN Arabic
+https://news.cgtn.com/resource/live/arabic/cgtn-a.m3u8
+
+#EXTINF:-1 group-title="News" tvg-logo="" ,ABC News
+https://abc-iview-mediapack.akamaized.net/out/v1/abcnews/master.m3u8
+
+#EXTINF:-1 group-title="News" tvg-logo="" ,Bloomberg Global
+https://www.bloomberg.com/media-manifest/streams/asia.m3u8
+
+
+############### Tv live – Documentary ###############
+
+#EXTINF:-1 group-title="Documentary" tvg-logo="" ,NASA TV Public
+https://ntv1.akamaized.net/hls/live/2012691/NASATV-Public/master.m3u8
+
+#EXTINF:-1 group-title="Documentary" tvg-logo="" ,Red Bull TV
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-Skate/master_1664.m3u8
+
+#EXTINF:-1 group-title="Documentary" tvg-logo="" ,WildEarth
+https://wildearth-plex.amagi.tv/playlist.m3u8
+
+
+############### Tv live – Sports (Free) ###############
+
+#EXTINF:-1 group-title="Sports" tvg-logo="" ,Edge Sport
+https://edgesport-samsung-uk.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports" tvg-logo="" ,Sports Grid
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports" tvg-logo="" ,Outdoor Sports Channel
+https://outdoorsport.akamaized.net/OS/index.m3u8
+
+
+############### Tv live – Music ###############
+
+#EXTINF:-1 group-title="Music" tvg-logo="" ,Q Music
+https://livestream.qmusic.nl/qmusic/live/playlist.m3u8
+
+#EXTINF:-1 group-title="Music" tvg-logo="" ,Radio Monte Carlo TV
+https://stream.rmc2.net/RMCStory/stream.m3u8
+
+
+############### Tv live – Kids (Free) ###############
+
+#EXTINF:-1 group-title="Kids" tvg-logo="" ,PBS Kids
+https://dai.google.com/linear/hls/event/xwYt62FyRZilNiRo8ZQ3KA/master.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="" ,Toon Goggles
+https://streamer-a.akamaihd.net/playlist.m3u8
+
+############### END Tv live ###############
